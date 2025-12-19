@@ -1,0 +1,19 @@
+package com.LMS.DTOs.UserService;
+
+import com.LMS.Constants.AccountStatus;
+import com.LMS.DTOs.RolesDTO.RoleResponseDTO;
+
+import java.util.List;
+import java.util.UUID;
+
+public record UserResponseDTO(
+        UUID userId,
+        String firstName,
+        String lastName,
+        String email,
+        String phoneNumber,
+        String gender,
+        AccountStatus accountStatus,
+        List<RoleResponseDTO> roles
+) {
+}

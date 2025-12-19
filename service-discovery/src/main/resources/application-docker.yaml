@@ -1,0 +1,21 @@
+eureka:
+  client:
+    register-with-eureka: false
+    fetch-registry: false
+    service-url:
+      defaultZone: http://service-discovery:8761/eureka/
+  instance:
+    hostname: service-discovery
+    prefer-ip-address: false
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
+  endpoint:
+    health:
+      show-details: always
+
+
+
+

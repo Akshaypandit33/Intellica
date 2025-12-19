@@ -1,0 +1,71 @@
+# Git
+.git
+.gitignore
+.gitattributes
+
+# IDE
+.idea
+.vscode
+*.iml
+*.iws
+*.ipr
+.DS_Store
+
+# Build artifacts
+target/
+**/target/
+node_modules/
+**/node_modules/
+.next/
+**/.next/
+dist/
+**/dist/
+
+# Logs
+*.log
+logs/
+
+# Documentation
+*.md
+docs/
+**/docs/
+
+# Test files
+**/test/
+**/__tests__/
+*.test.ts
+*.test.tsx
+*.test.js
+*.test.jsx
+*.spec.ts
+*.spec.tsx
+*.spec.js
+*.spec.jsx
+
+# Environment files
+.env
+.env.local
+.env.*.local
+**/.env
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Coverage reports
+coverage/
+.nyc_output/
+
+# Maven wrapper (if not needed in container)
+.mvn/wrapper/maven-wrapper.jar
+
+# Docker files (avoid recursive copying)
+docker-compose*.yml
+Dockerfile*
+.dockerignore
+
+
+

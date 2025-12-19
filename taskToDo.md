@@ -1,0 +1,1 @@
+1. user role assigned by is left because Context interceptor is not implemented yet to extract the current login user

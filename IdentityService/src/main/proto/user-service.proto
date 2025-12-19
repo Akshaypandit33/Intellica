@@ -1,0 +1,31 @@
+syntax ="proto3";
+
+option java_multiple_files = true;
+option java_package = "com.lms.identityservice.grpc";
+option java_outer_classname = "UserServiceProto";
+
+package GrpcUser;
+
+service UserService{
+  rpc authenticateUser(LoginRequestDTO) returns (UserResponseGrpc);
+}
+
+message LoginRequestDTO{
+  string email =1;
+  string password =2;
+  string schemaName = 3;
+}
+
+message UserResponseGrpc{
+  string userId=1;
+  string firstName=2;
+  string lastName=3;
+  string email=4;
+  string phoneNumber=5;
+  string gender=6;
+  string accountStatus=7;
+  repeated string roles=8;
+  string message = 9;
+  bool success = 10;
+}
+
